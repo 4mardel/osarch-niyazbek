@@ -1,0 +1,150 @@
+=== 7: number of .dll files in System32 === 
+3441
+=== 13: who listens on port 135 === 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1080
+  TCP    [::]:135               [::]:0                 LISTENING       1080
+=== 16: every svchost.exe with the services inside it === 
+
+Image Name                     PID Services                                    
+========================= ======== ============================================
+svchost.exe                    824 BrokerInfrastructure, DcomLaunch, PlugPlay, 
+                                   Power, SystemEventsBroker                   
+svchost.exe                   1080 RpcEptMapper, RpcSs                         
+svchost.exe                   1140 LSM                                         
+svchost.exe                   1284 BDESVC                                      
+svchost.exe                   1328 lmhosts                                     
+svchost.exe                   1368 NcbService                                  
+svchost.exe                   1392 TimeBrokerSvc                               
+svchost.exe                   1488 nsi                                         
+svchost.exe                   1572 netprofm                                    
+svchost.exe                   1676 EventLog                                    
+svchost.exe                   1768 gpsvc                                       
+svchost.exe                   1776 SysMain                                     
+svchost.exe                   1788 EventSystem                                 
+svchost.exe                   1804 Themes                                      
+svchost.exe                   1820 ProfSvc                                     
+svchost.exe                   2004 SENS                                        
+svchost.exe                   2036 CoreMessagingRegistrar                      
+svchost.exe                    576 Schedule                                    
+svchost.exe                   2056 Dnscache                                    
+svchost.exe                   2104 FontCache                                   
+svchost.exe                   2116 AudioEndpointBuilder                        
+svchost.exe                   2332 Dhcp                                        
+svchost.exe                   2428 Audiosrv                                    
+svchost.exe                   2496 TextInputManagementService                  
+svchost.exe                   2544 WinHttpAutoProxySvc                         
+svchost.exe                   2552 DusmSvc                                     
+svchost.exe                   2572 UserManager                                 
+svchost.exe                   2652 Wcmsvc                                      
+svchost.exe                   2720 ShellHWDetection                            
+svchost.exe                   2800 StateRepository                             
+svchost.exe                   2900 DispBrokerDesktopSvc                        
+svchost.exe                   2972 BFE, mpssvc                                 
+svchost.exe                   3012 LanmanWorkstation                           
+svchost.exe                   2096 CryptSvc                                    
+svchost.exe                   3116 DPS                                         
+svchost.exe                   3128 iphlpsvc                                    
+svchost.exe                   3136 IKEEXT                                      
+svchost.exe                   3148 DiagTrack                                   
+svchost.exe                   3196 LanmanServer                                
+svchost.exe                   3276 Winmgmt                                     
+svchost.exe                   3332 TrkWks                                      
+svchost.exe                   3400 WpnService                                  
+svchost.exe                   3552 fdPHost                                     
+svchost.exe                   3560 NcdAutoSetup                                
+svchost.exe                   3888 FDResPub                                    
+svchost.exe                    852 camsvc                                      
+svchost.exe                   3308 AppXSvc                                     
+svchost.exe                   4276 WSAIFabricSvc                               
+svchost.exe                   4692 DeviceAssociationService                    
+svchost.exe                   4920 SSDPSRV                                     
+svchost.exe                   4676 RmSvc                                       
+svchost.exe                   4976 webthreatdefsvc                             
+svchost.exe                   5000 Appinfo                                     
+svchost.exe                   3268 CDPUserSvc_54be6                            
+svchost.exe                   2604 webthreatdefusersvc_54be6                   
+svchost.exe                   4508 WpnUserService_54be6                        
+svchost.exe                   3080 TokenBroker                                 
+svchost.exe                   5296 CDPSvc                                      
+svchost.exe                   5440 wlidsvc                                     
+svchost.exe                   5972 ClipSVC                                     
+svchost.exe                   6024 WdiSystemHost                               
+svchost.exe                   6052 PcaSvc                                      
+svchost.exe                   5568 cbdhsvc_54be6                               
+svchost.exe                   6556 UdkUserSvc_54be6                            
+svchost.exe                   7100 LicenseManager                              
+svchost.exe                  10548 wuauserv                                    
+svchost.exe                   1832 lfsvc                                       
+svchost.exe                   4712 DoSvc                                       
+svchost.exe                   5584 StorSvc                                     
+svchost.exe                   9476 BITS                                        
+svchost.exe                   1256 InventorySvc                                
+svchost.exe                   9200 UsoSvc                                      
+svchost.exe                   1436 W32Time                                     
+svchost.exe                   8688 whesvc                                      
+svchost.exe                  10960 wscsvc                                      
+svchost.exe                   5888 WbioSrvc                                    
+svchost.exe                   2792 NgcCtnrSvc                                  
+svchost.exe                   5756 InstallService                              
+svchost.exe                   9328 wuqisvc                                     
+svchost.exe                   3184 NetSetupSvc                                 
+=== 17: files in C:\Windows\Logs changed in the last 7 days (forfiles /d +11/29/2026) === 
+
+12/6/2026 "C:\Windows\Logs\IsolationSession.log"
+12/6/2026 "C:\Windows\Logs\MeasuredBoot"
+12/6/2026 "C:\Windows\Logs\MoSetup"
+12/6/2026 "C:\Windows\Logs\SIH"
+12/6/2026 "C:\Windows\Logs\StorGroupPolicy.log"
+12/6/2026 "C:\Windows\Logs\waasmedic"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate"
+12/6/2026 "C:\Windows\Logs\CBS\CBS.log"
+12/6/2026 "C:\Windows\Logs\DISM\dism.log"
+ERROR: Access is denied for "C:\Windows\Logs\MeasuredBoot\".
+12/6/2026 "C:\Windows\Logs\MoSetup\UpdateAgent.log"
+12/6/2026 "C:\Windows\Logs\NetSetup\service.0.etl"
+12/6/2026 "C:\Windows\Logs\SIH\SIH.20261206.154239.533.1.etl"
+ERROR: Access is denied for "C:\Windows\Logs\SystemRestore\".
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_104205_383.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_104525_371.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.154230.925.1.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.154354.764.1.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.154354.764.2.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.154354.764.3.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.154354.764.4.etl"
+12/6/2026 "C:\Windows\Logs\WinREAgent\diagerr.xml"
+12/6/2026 "C:\Windows\Logs\WinREAgent\diagwrn.xml"
+12/6/2026 "C:\Windows\Logs\WinREAgent\setupact.log"
+12/6/2026 "C:\Windows\Logs\WinREAgent\setuperr.log"
+=== 19: robocopy mirror of C:\dojo to C:\dojo-copy, *.txt skipped - the log file === 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Sunday, December 6, 2026 3:49:53 PM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+	    
+Exc Files : *.txt
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\
+	                   0	C:\dojo\a\
+	                   0	C:\dojo\a\b\
+	                   0	C:\dojo\a\b\c\
+	                   1	C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :         2         0         2         0         0         0
+   Bytes :     8.4 k         0     8.4 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, December 6, 2026 3:49:53 PM
+
