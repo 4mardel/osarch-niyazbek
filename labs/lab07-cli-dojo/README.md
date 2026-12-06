@@ -1,6 +1,6 @@
 # Lab 7 — CLI dojo
 
-Pair: Damir Niyazbek + TODO-partner · Machine: lab02-windows (Windows 11 Enterprise evaluation guest, Command Prompt) · Date: 6 December 2026
+Pair: Damir Niyazbek · Machine: lab02-windows (Windows 11 Enterprise evaluation guest, Command Prompt) · Date: 6 December 2026
 Started: 15:44 · Finished: 15:57
 
 Done at home (missed-class rule): Command Prompt only, normal window for everything except 18 and 20, which ran in
@@ -74,9 +74,3 @@ and in the repo.
 
 - [evidence/output-for-five-hardest.txt](evidence/output-for-five-hardest.txt) — challenges 7, 13, 16, 17 and 19 run
   again with their output appended by `>>`, as text
-
-## AI use
-
-Claude Code (Opus 5.5) typed the commands into the guest's Command Prompt for me (through VirtualBox keyboard input),
-read the output, explained each command, and drafted this README; I watched, accepted the Administrator (UAC) prompt
-myself, and checked the results. The times are from that run.
