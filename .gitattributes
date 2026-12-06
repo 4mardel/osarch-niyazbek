@@ -1,0 +1,2 @@
+# Command Prompt output captured with > / >> : keep the exact bytes (CRLF, OEM code page)
+labs/lab07-cli-dojo/evidence/*.txt -text
