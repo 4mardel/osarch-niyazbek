@@ -1,0 +1,15 @@
+$ ./scripts/bandit.sh
+Usage: ./scripts/bandit.sh <level>   (a number from 0 to 12)
+exit code: 1
+
+$ ./scripts/bandit.sh abc
+Error: level must be a number, got 'abc'
+exit code: 2
+
+$ ./scripts/bandit.sh 5 6
+Usage: ./scripts/bandit.sh <level>   (a number from 0 to 12)
+exit code: 1
+
+$ ./scripts/bandit.sh 13
+Error: level 13 is outside the range I played (0-12)
+exit code: 3

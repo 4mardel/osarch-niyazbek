@@ -1,2 +1,7 @@
 # Command Prompt output captured with > / >> : keep the exact bytes (CRLF, OEM code page)
 labs/lab07-cli-dojo/evidence/*.txt -text
+
+# Bash scripts must keep LF line endings or bash on Linux chokes on the CR
+*.sh text eol=lf
+# Lab 8 evidence captured on Linux with > and script: keep the exact bytes
+labs/lab08-bandit/evidence/*.txt -text

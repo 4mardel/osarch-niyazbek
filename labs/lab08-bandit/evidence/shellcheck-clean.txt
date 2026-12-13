@@ -1,0 +1,5 @@
+$ shellcheck --version | head -2
+ShellCheck - shell script analysis tool
+version: 0.11.0
+$ shellcheck scripts/bandit.sh
+exit code: 0
