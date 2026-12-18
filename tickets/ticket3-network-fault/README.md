@@ -1,6 +1,6 @@
 # Ticket 3 — The intern cannot see the shared folder
 
-**Pair:** Damir Niyazbek (CYB6-26) and **TODO: partner's name**
+**Pair:** Damir Niyazbek (CYB6) and Amir Kim (CYB6)
 **Machines:** `lab01-ubuntu` (Ubuntu 26.04 LTS) and `lab02-windows` (Windows 11), both on Damir's laptop (ASUS TUF Gaming F15, VirtualBox NAT network 10.0.2.0/24)
 **Who did which machine:** TODO (for example: Damir at the keyboard on both VMs, partner writing the rows; fill in what actually happened)
 
