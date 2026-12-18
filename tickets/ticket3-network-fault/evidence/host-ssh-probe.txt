@@ -1,0 +1,19 @@
+Run on the host (Windows 11, Git Bash). VirtualBox NAT network forwards 127.0.0.1:2222 -> 10.0.2.5:22.
+
+## During the fault (18.12.2026 ~12:00 Almaty)
+$ ssh -o BatchMode=yes -o ConnectTimeout=8 -p 2222 damir@127.0.0.1 'hostname'
+Connection timed out during banner exchange
+Connection to 127.0.0.1 port 2222 timed out
+
+## After `sudo netplan apply` (~12:15)
+$ scp -o BatchMode=yes -o ConnectTimeout=10 -P 2222 'damir@127.0.0.1:t3/*.txt' ...
+damir@127.0.0.1: Permission denied (publickey,password).
+
+## After `sudo reboot` of the Ubuntu guest (12:19:06)
+$ ssh -o BatchMode=yes -o ConnectTimeout=8 -p 2222 damir@127.0.0.1 true
+damir@127.0.0.1: Permission denied (publickey,password).
+
+"Permission denied" means the SSH server inside the guest answered, so the guest
+network was up. (No key is installed for this host, so the login itself is refused,
+which is expected.) "Timed out during banner exchange" means VirtualBox accepted the
+connection but the guest never answered.

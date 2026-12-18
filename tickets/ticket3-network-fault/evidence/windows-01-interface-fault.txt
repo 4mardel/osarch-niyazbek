@@ -1,0 +1,5 @@
+
+Admin State    State          Type             Interface Name
+-------------------------------------------------------------------------
+Disabled       Disconnected   Dedicated        Ethernet
+

@@ -1,0 +1,23 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : lab02-windows
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-B3-FC-59
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::bfab:a14:ada9:a274%10(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.50(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 10.0.2.1
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+                                       1.1.1.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled

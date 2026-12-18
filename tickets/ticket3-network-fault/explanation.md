@@ -1,0 +1,3 @@
+# For Madina
+
+Each of the two new computers had its network connection switched off inside the computer itself (on one the network card was turned off, on the other a setting told it never to connect), so they couldn't reach the shared folder or the internet even though your computer and the office network were fine. I switched the connection back on and removed that setting, then restarted both computers and checked that they still connect after the restart. The shared folder and the internet now open normally, and if it happens again, tell IT which computer it is and roughly what time it stopped working.

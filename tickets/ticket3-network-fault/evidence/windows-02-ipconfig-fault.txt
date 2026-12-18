@@ -1,0 +1,8 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : lab02-windows
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No

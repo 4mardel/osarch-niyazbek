@@ -1,0 +1,7 @@
+PING google.com (173.194.220.139) 56(84) bytes of data.
+64 bytes from lk-in-f139.1e100.net (173.194.220.139): icmp_seq=1 ttl=64 time=96.3 ms
+64 bytes from lk-in-f139.1e100.net (173.194.220.139): icmp_seq=2 ttl=64 time=99.4 ms
+
+--- google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1725ms
+rtt min/avg/max/mdev = 96.251/97.835/99.420/1.584 ms
