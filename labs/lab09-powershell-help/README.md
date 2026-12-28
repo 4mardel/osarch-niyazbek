@@ -21,7 +21,7 @@ Q3–Q15, the CMD part and the write-up were done with Claude Code, see "Use of 
 
 **Path:** `Get-Command *service*` → `Get-Command -Verb Stop` → `Get-Command -Verb List` → `Get-Command -Verb Show` → `Get-Command -Noun Process` → `Get-Help` → `Get-Help List -Full` → `Get-Help Get-ChildItem -Full`
 
-**Note (optional):**
+**Note (optional):** A step is missing before the last one. `Get-Help List -Full` does not show `Get-ChildItem`, and I don't remember how I found the name.
 
 ### Q3 — show hidden files
 
