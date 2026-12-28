@@ -44,6 +44,7 @@ Week 6 — `tldr` : [tools/tldr.md](tools/)
 |------------|------|----------|
 | Lab 5 | Claude Code (Opus 5.5) | Ran the file/xxd/iconv diagnosis with me, wrote scripts/fix.sh and the README draft, handled the git commit/push. I provided the file, did the first look in Excel/terminal/LibreOffice, took all screenshots, verified the fixed file in Excel, Calc and the terminal, and reviewed the write-up. |
 | Lab 8 | Claude Code (Opus 5.5) | Played Bandit 0–12 over SSH, wrote scripts/bandit.sh, made the three evidence files on the WSL Ubuntu guest and drafted the README. Passwords kept in a private file outside the repo. I have to re-play the levels myself and be able to explain each command and the script at the defence. |
+| Lab 9 | Claude Code (Opus 5.6) | Worked out the help searches for Q3–Q15 and the three CMD questions, ran them with scripts on my Windows guest (I signed in to it), made evidence/help-session-q3-q15.txt and evidence/cmd-equivalents.txt, and drafted those answers, the comparison and the closing paragraph. Q1 and Q2 are my own. No web search was used. |
 
 > Declaring this costs nothing. Not declaring it, when it comes up at the
 > defence, costs the assignment.

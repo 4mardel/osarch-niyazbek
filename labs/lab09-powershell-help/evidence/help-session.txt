@@ -1,0 +1,28 @@
+**********************
+PowerShell transcript start
+Start time: 20261227173758
+Username: LAB02-WINDOWS\damir
+RunAs User: LAB02-WINDOWS\damir
+Configuration Name: 
+Machine: LAB02-WINDOWS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Users\damir\AppData\Local\Microsoft\WindowsApps\pwsh.exe
+Process ID: 8648
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.26300
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is labs\lab09-powershell-help\evidence\help-session.txt
+PS C:\Users\damir\osarch-niyazbek> dir labs\lab09-powershell-help\evidence
+
+    Directory: C:\Users\damir\osarch-niyazbek\labs\lab09-powershell-help\evidence
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/27/2026  5:37 PM            694 help-session.txt
+
