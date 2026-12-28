@@ -1,4 +1,4 @@
-Lab 9 - help paths for Q3-Q15, replayed with a script (Claude Code) on the Windows guest and put in question order.
+
 PowerShell 7.7.1 on Microsoft Windows 10.0.26300, LAB02-WINDOWS, 2026-12-28 12:52. 'PS>' lines are the commands, full output below each.
 
 ========== Q3 - show hidden files ==========
